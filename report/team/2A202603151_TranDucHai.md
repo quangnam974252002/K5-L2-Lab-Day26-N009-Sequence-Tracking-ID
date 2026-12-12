@@ -7,7 +7,7 @@
 - Email: dstranhai24@gmail.com
 - STT trong nhóm: 2
 - Khúc phụ trách: frame 4–9
-- Vai trò trong nhóm: Giữ guideline; duy trì `QUYET_DINH.md`, `SO_ID.csv`, `PHOI_HOP.md`
+- Vai trò trong nhóm: Giữ guideline; duy trì `QUYET_DINH.md`, `PHOI_HOP.md`
 
 ## 2. Phần việc phụ trách
 
