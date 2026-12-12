@@ -15,7 +15,7 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 |   1 | Phạm Quang Nam | 2A202603111 | quangnam97425@gmail.com | 0–4          | Trưởng nhóm |
 |   2 | Trần Đức Hải | 2A202603151 |dstranhai24@gmail.com| 4–9          | Giữ guideline |
 |   3 | Nguyễn Sơn Tùng | 2A202603053 |sontung18072004@gmail.com| 9–15         | Giữ sổ ID |
-|   4 | Đoàn Quang Minh | 2A202603228 | ngocanhdaovu1709@gmail.com| 15–24        | QC (kiêm viết báo cáo & kiểm hướng/kích thước nếu nhóm 4) |
+|   4 | Đào Vũ Ngọc Anh | 2A202603071 | ngocanhdaovu1709@gmail.com| 15–24        | QC (kiêm viết báo cáo & kiểm hướng/kích thước nếu nhóm 4) |
 
 *(Nếu nhóm 5 hoặc 6 người, thêm dòng 5, 6 và cập nhật cột `Khúc (frame)` đúng theo bảng chia khúc trong `PHOI_HOP.md`.)*
 
