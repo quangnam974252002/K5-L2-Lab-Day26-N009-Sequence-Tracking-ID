@@ -12,3 +12,6 @@
 | Phase 1 | 3 → 4 | 15 | 4 `Pedestrian` tại `(-21.8, -5.0)`, `(-21.8, -4.3)`, `(-12.5, -5.5)`, `(-12.3, -4.8)` | Hướng mũi khối ngược ~170°–178° giữa người 3 (`0°`) và người 4 (`-168°` đến `-178°`) | Đã sửa |
 | Phase 1 | 3 → 4 | 15 | `Truck` `(37.9, 0.4)` và 9 `Pedestrian` | Kích thước lệch quá 15% (`Truck` dài `4.88 m` vs `6.84 m`; một số `Pedestrian` lệch chiều dài/rộng) | Đã sửa |
 | Phase 1 | 3 → 4 | 15 | `Car` `(32.3, 6.8)` và 3 `Pedestrian` `(24.4, 8.8)`, `(24.5, 8.3)`, `(-24.2, 7.1)` | Chỉ người 4 gán tại frame gối 15 | Đã sửa |
+
+| Phase 2 | 4 → 1,2,3,4 | 0–24 | `Van` (`gid = 3`) tại `(41.0, 3.3)` → `(18.5, 4.0)` | Trùng 2 đoạn Track `0–3` và `4–9` lên đoạn `0–19`, và 3 đoạn `0–19`, `13`, `20–24` bị thiếu `gid` do bất đồng lớp `Van`/`Car` từ Phase 1 | Đã sửa (xóa 2 đoạn trùng, gán thống nhất `gid = 3` xuyên suốt `0–24`) |
+| Phase 2 | 4 → 1,2,3,4 | 4, 9, 15 | Toàn bộ 27 Track (`gid = 1..27`) tại 3 frame nối | Kiểm tra tính liên tục ID và lớp qua chỗ nối bằng `tools/ghep.py --track` | Đã kiểm tra (`khac_biet_p2.csv` đạt `0` dòng lỗi) |
