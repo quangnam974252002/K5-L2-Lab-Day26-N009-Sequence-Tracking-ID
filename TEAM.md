@@ -2,9 +2,9 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm:
-- Lớp / Level:
-- Repo nhóm: `K5-<Level>-DAY26-<TenNhom>-SequenceTrackingID`
+- Tên nhóm: N009
+- Lớp / Level: K5-L2
+- Repo nhóm: `K5-L2-DAY26-N009-SequenceTrackingID`
 
 ## Thành viên
 
